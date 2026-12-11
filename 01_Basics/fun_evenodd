@@ -1,0 +1,21 @@
+#include<stdio.h>
+int evenodd(int n);
+int main(){
+    int num,result;
+    printf("enter number\n");
+    scanf("%d",&num);
+    result=evenodd(num);
+    if (result==1){
+        printf("even numebr");
+    }else{
+        printf("odd number");
+    }
+    return 0;
+}
+int evenodd(int n){
+    if(n%2==0){
+        return 1;
+    }else{
+        return 0;
+    }
+}
