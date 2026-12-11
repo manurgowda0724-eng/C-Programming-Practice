@@ -1,0 +1,13 @@
+#include<stdio.h>
+int square(int n);
+int main(){
+    int num,result;
+    printf("enter number\n");
+    scanf("%d",&num);
+    result=square(num);
+    printf("result is %d",result);
+    return 0;
+}
+int square(int n){
+    return n*n;
+}
