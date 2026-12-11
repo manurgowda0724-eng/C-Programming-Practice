@@ -1,0 +1,25 @@
+#include<stdio.h>
+//No arguments , no return value
+void greet(void){
+    printf("hello\n");
+}
+// Arguments , no return value
+void displaysum(int a, int b){
+    printf("sum=%d\n",a+b);
+}
+//No argumnets with return value
+int getnumber(void){
+    return 10;
+}
+//Arguments , with return value
+int multiply(int a,int b){
+    return a*b;
+}
+int main(){
+    greet();
+    displaysum(5,6);
+    printf("Number=%d\n",getnumber());
+    printf("product= %d\n",multiply(5,6));
+    return 0;
+}
+
