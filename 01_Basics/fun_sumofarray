@@ -1,0 +1,22 @@
+#include<stdio.h>
+int sumofarray(int arr[], int size);
+int main(){
+    int arr[5],result;
+    printf("enter 5 numbers\n");
+    for(int i=0;i<5;i++){
+        scanf("%d",&arr[i]);
+    }
+    result=sumofarray(arr,5);
+    printf("array of sum=%d",result);
+
+    return 0;
+}
+int sumofarray(int arr[], int size){
+    int sum=0;
+    for(int i=0;i<size;i++){
+        sum+=arr[i];
+    }
+    return sum;
+}
+
+
